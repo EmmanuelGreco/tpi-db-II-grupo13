@@ -1,0 +1,12 @@
+Ejecutar los Scripts por primera vez en el siguiente orden:
+
+- 00. Creacion DB.sql
+- 02. Generacion de datos.sql
+- 03. Vistas.sql
+- 04. Procedimientos Almacenados.sql
+- 05. Trigger y transacciones.sql
+
+
+El siguiente Script se utilizará en caso de necesitar Eliminar la BD:
+
+- 01. Limpieza y Reseteo DB
